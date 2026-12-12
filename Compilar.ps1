@@ -38,6 +38,7 @@ try {
         Copy-Item -LiteralPath "$PSScriptRoot\README.md" -Destination "$Raiz\Orbita\Guia.md"
         New-Item -ItemType Directory -Force -Path "$Raiz\Orbita\docs" | Out-Null
         Copy-Item -LiteralPath "$PSScriptRoot\docs\perfis.png" -Destination "$Raiz\Orbita\docs\perfis.png"
+        Copy-Item -LiteralPath "$PSScriptRoot\docs\icone.png" -Destination "$Raiz\Orbita\docs\icone.png"
         Compress-Archive -Path "$Raiz\Orbita\*" -DestinationPath "$Raiz\Orbita-win-x64.zip" -Force
     }
 } finally { Pop-Location }

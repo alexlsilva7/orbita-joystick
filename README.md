@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="docs/icone.png" alt="Ícone do Órbita" width="96">
+</p>
+
 # Órbita
 
-Controle o mouse, os vídeos e o teclado do Windows com um joystick. O Órbita foi desenvolvido para o EasySMX X05 e usa XInput para ler os comandos.
+Controle o mouse, os vídeos e o teclado do Windows com um joystick. O Órbita usa XInput para ler os comandos.
 
 ![Tela de perfis do Órbita](docs/perfis.png)
 
@@ -12,12 +16,12 @@ Perfis para Desktop, YouTube e Twitch vêm prontos para personalização. Você 
 2. Extraia todo o conteúdo do ZIP em uma pasta de sua escolha.
 3. Abra **Orbita.exe**. O pacote inclui o ambiente .NET necessário.
 
-O aplicativo foi desenvolvido para Windows 11 x64. Ele foi planejado para o EasySMX X05 em modo XInput. Outros controles XInput podem funcionar, mas não foram testados fisicamente.
+O aplicativo foi desenvolvido para Windows 11 x64 e controles compatíveis com XInput. A compatibilidade de cada modelo depende do modo de conexão e deve ser verificada na aba Diagnóstico.
 
 ## Primeiro uso
 
 1. Abra **Orbita.exe**. Se estiver usando o ZIP, extraia o pacote completo antes de abrir. Mantenha todos os arquivos da pasta juntos.
-2. Conecte o X05 em modo compatível com XInput. Abra **Diagnóstico** e mova os analógicos. Em caso de múltiplos dispositivos, selecione a porta que responde aos comandos.
+2. Conecte um controle compatível com XInput. Abra **Diagnóstico** e mova os analógicos. Em caso de múltiplos dispositivos, selecione a porta que responde aos comandos.
 3. Abra **Perfis**. A lista suspensa escolhe o perfil que será editado. Use **Ativar** para aplicá-lo ou troque de perfil diretamente pelo menu radial.
 4. Fechar a janela mantém o aplicativo junto ao relógio. Dê dois cliques no ícone para reabrir. Use o menu do ícone ou **Sair do aplicativo** para encerrar.
 

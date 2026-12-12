@@ -9,6 +9,9 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AssemblyName>Orbita</AssemblyName>
     <Product>Órbita</Product>
-    <Version>1.1.0</Version>
+    <Version>1.2.0</Version>
   </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Orbita.ico" />
+  </ItemGroup>
 </Project>

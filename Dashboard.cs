@@ -19,15 +19,16 @@ public partial class Dashboard:Window
     public Dashboard(Runtime runtime){
         run=runtime;
         Title="Órbita  ·  Controle do PC";Background=ColorOf(Bg);Foreground=ColorOf(Ink);
+        Icon=System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/Orbita;component/Orbita.ico"));
         FontFamily=new FontFamily("Segoe UI");
         Width=Math.Min(1120,SystemParameters.WorkArea.Width);Height=Math.Min(800,SystemParameters.WorkArea.Height);
         MinWidth=840;MinHeight=550;WindowStartupLocation=WindowStartupLocation.CenterScreen;
         edited=C.Selected;
         var root=new DockPanel{Background=ColorOf(Bg)};Content=root;
         var side=new DockPanel{Width=196,Background=ColorOf("#151925")};DockPanel.SetDock(side,Dock.Left);root.Add(side);
-        var mark=Txt("◉",29,Mint);mark.RenderTransform=new RotateTransform(-30,14,16);
+        var mark=new Image{Source=Icon,Width=32,Height=32};
         var logo=Row(mark,Txt("Órbita",25,Ink,true).Gap(9));DockPanel.SetDock(logo,Dock.Top);side.Add(logo.Gap(22,21,0,24));
-        var foot=Col(Cap("Em uso"),active.Gap(0,4,0,15),Txt("EasySMX X05",14,Ink,true),status.Gap(0,3,0,16),
+        var foot=Col(Cap("Em uso"),active.Gap(0,4,0,15),Txt("Controle XInput",14,Ink,true),status.Gap(0,3,0,16),
             Btn("Pausar / retomar",()=>run.SetPaused(!run.UserPaused),PanelBg,Mint).Gap(0,0,0,8),
             Btn("Sair do aplicativo",()=>Quit(),PanelBg,Muted));
         DockPanel.SetDock(foot,Dock.Bottom);side.Add(foot.Gap(15,10,15,15));
@@ -92,7 +93,7 @@ public partial class Dashboard:Window
         body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(0.95,GridUnitType.Star)});
         body.ColumnDefinitions.Add(new ColumnDefinition{Width=new GridLength(1.05,GridUnitType.Star)});
         drawing=new ControllerView(b=>{if(Actions.Buttons.Contains(b))Bind(b);else Alert(this,b=="BACK"?"Segure BACK e escolha o perfil com o analógico direito.":"START abre ou fecha o teclado virtual.");}){MaxHeight=239};
-        var left=Col(Box(Col(Pair(Cap("EasySMX X05"),Txt("XInput",12,Mint,true)),drawing.Gap(0,12,0,10),
+        var left=Col(Box(Col(Pair(Cap("Controle"),Txt("XInput",12,Mint,true)),drawing.Gap(0,12,0,10),
             Paragraph("Clique em um botão do desenho para editar suas ações.",13)),PanelBg,17,15,Line));
         var sticks=Col(Cap("Analógicos").Gap(0,0,0,13));
         void Axis(string label,string current,Action<string> setter){

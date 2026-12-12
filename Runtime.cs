@@ -169,7 +169,7 @@ public static class Program
             var window=new Dashboard(run);
             app.MainWindow=window;
             using var tray=new Forms.NotifyIcon{
-                Text="Órbita  ·  EasySMX X05",Icon=System.Drawing.Icon.ExtractAssociatedIcon(Environment.ProcessPath!)??System.Drawing.SystemIcons.Application,
+                Text="Órbita  ·  Controle do PC",Icon=System.Drawing.Icon.ExtractAssociatedIcon(Environment.ProcessPath!)??System.Drawing.SystemIcons.Application,
                 Visible=true,ContextMenuStrip=new Forms.ContextMenuStrip()
             };
             void Show(){window.Show();window.WindowState=WindowState.Normal;window.Activate();}
