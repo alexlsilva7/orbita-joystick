@@ -1,0 +1,16 @@
+global using System;
+global using System.Collections.Generic;
+global using System.IO;
+global using System.Linq;
+global using System.Windows;
+global using System.Windows.Controls;
+global using System.Windows.Media;
+global using System.Windows.Threading;
+global using System.Windows.Input;
+global using System.Runtime.InteropServices;
+global using System.Diagnostics;
+global using System.Threading;
+global using System.Threading.Tasks;
+global using Forms = System.Windows.Forms;
+global using KeyCode = System.Windows.Forms.Keys;
+global using static Orbita.Ui;

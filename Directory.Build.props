@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup Condition="'$(X05_BUILD)' != ''">
+    <BaseIntermediateOutputPath>$(X05_BUILD)\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(X05_BUILD)\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
